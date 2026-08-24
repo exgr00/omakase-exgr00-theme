@@ -1,0 +1,23 @@
+omarchy-omakase-exgr00-theme/
+├── backgrounds/
+│   └── omakase-exgr00.jpg
+├── alacritty.toml
+├── btop.theme
+├── chromium.theme
+├── colors.toml
+├── ghostty.conf
+├── hyprland.conf
+├── hyprlock.conf
+├── icons.theme
+├── kitty.conf
+├── mako.ini
+├── neovim.lua
+├── preview.png
+├── swayosd.css
+├── vscode.json
+├── walker.css
+├── waybar.css
+├── install-local.sh
+├── LICENSE
+├── README.md
+└── STRUCTURE.txt
